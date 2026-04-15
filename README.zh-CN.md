@@ -2,6 +2,8 @@
 
 [English](./README.md)
 
+![head.webp](./head.webp)
+
 `pexels-media` 是一个 Codex skill，用来通过 Pexels API 搜索、查看和下载图片与视频素材。
 
 这个 skill 适合这样的工作流：用户提供自己的 Pexels API key，然后通过结构化命令快速获取素材，而不需要手动打开 Pexels 网站查找。

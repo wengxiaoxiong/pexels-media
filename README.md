@@ -1,5 +1,7 @@
 # Pexels Media Skill
 
+![head.webp](./head.webp)
+
 [简体中文](./README.zh-CN.md)
 
 `pexels-media` is a Codex skill for searching, inspecting, and downloading stock photos and videos from the Pexels API.
