@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pexels Media"
+  short_description: "Search and fetch Pexels photos and videos"
+  default_prompt: "Use $pexels-media to search Pexels photos or videos with a provided Pexels API key, then return the best asset links."
