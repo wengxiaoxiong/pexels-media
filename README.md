@@ -1,5 +1,7 @@
 # Pexels Media Skill
 
+[简体中文](./README.zh-CN.md)
+
 `pexels-media` is a Codex skill for searching, inspecting, and downloading stock photos and videos from the Pexels API.
 
 The skill is designed for workflows where a user provides a Pexels API key and wants fast, structured access to media assets without manually browsing the Pexels website.
@@ -25,6 +27,8 @@ The skill is designed for workflows where a user provides a Pexels API key and w
 ## Authentication
 
 The Pexels API uses the `Authorization` header with your API key.
+
+You can apply for an API key at: `https://www.pexels.com/api/`
 
 Recommended setup:
 
