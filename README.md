@@ -8,6 +8,16 @@
 
 The skill is designed for workflows where a user provides a Pexels API key and wants fast, structured access to media assets without manually browsing the Pexels website.
 
+## Install
+
+Install this skill with:
+
+```bash
+npx skills add https://github.com/wengxiaoxiong/pexels-media
+```
+
+This repository is meant to be installed as a skill source through the command above.
+
 ## Features
 
 - Search stock photos with filters such as query, orientation, size, color, locale, page, and page size

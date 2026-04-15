@@ -8,6 +8,16 @@
 
 这个 skill 适合这样的工作流：用户提供自己的 Pexels API key，然后通过结构化命令快速获取素材，而不需要手动打开 Pexels 网站查找。
 
+## 安装方式
+
+请使用下面的命令安装这个 skill：
+
+```bash
+npx skills add https://github.com/wengxiaoxiong/pexels-media
+```
+
+这个仓库的推荐使用方式，就是通过上面的命令作为 skill 源进行安装。
+
 ## 功能
 
 - 按关键词搜索图片，并支持方向、尺寸、颜色、语言区域、页码和每页数量等筛选
